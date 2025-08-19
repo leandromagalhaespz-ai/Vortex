@@ -1,0 +1,140 @@
+body{
+
+  overflow-y: hidden;
+  overflow-x: hidden;
+
+
+
+}
+
+
+
+.container {
+
+  position: relative;
+  width: 400px;
+  height: 400px;
+}
+
+.circle {
+  position: absolute;
+  width: 120vh;
+  height:120vh;
+  background-color: #a803c9; /* Verde Starbucks */
+  border-radius: 50%;
+  top: 150%;
+  transform: translateY(-30%);
+  left: 300%;
+  z-index: 0;
+ 
+}
+
+.moeda{
+    cursor: auto;
+position: absolute;
+  width: 75vh;
+  height:75vh;
+    top: 30%;
+left: 280%;
+
+
+}
+
+
+
+nav ul{
+left: 70%;
+list-style: none;
+margin: 2%;
+padding: 0%;
+position: absolute;
+display: flex;
+
+}
+
+nav li{
+
+margin-left: 15%;
+
+
+
+}
+
+
+nav a{
+    font-size: 120%;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+text-decoration: none;
+color: black;
+
+
+}
+
+
+
+nav a:hover {
+
+color: #e53feb;    
+}
+
+
+   h1 {
+      user-select: none;
+    text-align: center;
+    position: relative;
+    left: 100%;
+    top: 100%;
+       
+      
+      font-size: 2.8em;
+    
+     
+    }
+    h1 span {
+      user-select: none;
+      font-size: larger;
+       font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      color: #de2f9e; /* Cor roxa */
+    }
+
+
+
+    .logo{
+      left: 5%;
+     top: 0.90%;
+      padding: 0%;
+      position: absolute;
+      width: 15vh;
+      height:15vh;
+
+
+    }
+
+
+
+
+
+  .pata {
+    
+  
+    position: relative;
+     
+    left: 170%;
+    top: 37.2rem;
+    width: 20vh;
+    height: 20vh;
+
+ 
+  
+   
+    }
+
+.poeta {
+    position: relative;
+     
+    left: 125%;
+    top: 25rem;
+    width: 20vh;
+    height: 20vh;
+  
+}
